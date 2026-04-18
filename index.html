@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Toko Kopi Meraya – Specialty Coffee Shop di Surabaya. Nikmati kopi berkualitas tinggi, biji kopi pilihan, dan peralatan brewing profesional. Rating 5.0 ⭐ di Jl. Genteng Besar No.77A Surabaya." />
+  <meta name="keywords"
+    content="kopi surabaya, specialty coffee, toko kopi meraya, biji kopi, brewing equipment, kafe surabaya, V60, French Press" />
+  <meta property="og:title" content="Toko Kopi Meraya – Specialty Coffee Surabaya" />
+  <meta property="og:description"
+    content="Your one-stop destination for premium coffee in Surabaya. Rating 5.0 bintang!" />
+  <meta property="og:type" content="website" />
+  <title>Toko Kopi Meraya – Specialty Coffee Surabaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Meraya</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Beranda</a></li>
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#beans" class="nav-link">Biji Kopi</a></li>
+        <li><a href="#reviews" class="nav-link">Ulasan</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+      </ul>
+      <a href="https://gofood.link/a/SnPYZ4j" target="_blank" class="nav-cta" id="navOrderBtn">Pesan Sekarang</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-sticky">
+
+      <!-- Canvas Animation Background -->
+      <div class="hero-canvas-wrap">
+        <canvas id="coffeeCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Loading Overlay -->
+      <div class="canvas-loader" id="canvasLoader">
+        <div class="loader-inner">
+          <span class="loader-icon">☕</span>
+          <p class="loader-text">Menyeduh pengalaman...</p>
+          <div class="loader-bar-wrap">
+            <div class="loader-bar" id="loaderBar"></div>
+          </div>
+          <span class="loader-pct" id="loaderPct">0%</span>
+        </div>
+      </div>
+
+      <div class="hero-content" id="heroContent">
+        <div class="hero-badge">
+          <span class="star">★★★★★</span>
+          <span>5.0 Rating · 100+ Ulasan</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-sub">Toko Kopi</span>
+          <span class="hero-main">Meraya</span>
+        </h1>
+        <p class="hero-desc">Specialty coffee shop di jantung Surabaya.<br />Dari biji pilihan terbaik, diseduh dengan
+          penuh <em>rasa</em>.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary" id="heroMenuBtn">Lihat Menu</a>
+          <a href="https://gofood.link/a/SnPYZ4j" target="_blank" class="btn btn-outline" id="heroOrderBtn">Order via
+            GoFood</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-icon">📍</span>
+            <span>Jl. Genteng Besar No.77A, Surabaya</span>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <span class="meta-icon">🕐</span>
+            <span>09:00 – 20:00 Setiap Hari</span>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <span class="meta-icon">📞</span>
+            <span>0811-300-576</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="scroll-hint" id="scrollHint">
+        <span class="scroll-hint-text">Scroll to Explore</span>
+        <a href="#about" class="hero-scroll-down" aria-label="Scroll down">
+          <div class="scroll-line"></div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <!-- FOTO INTERIOR: Masukkan path foto interior Anda di sini -->
+          <img src="Img/Interior.webp" alt="Interior Toko Kopi Meraya" class="about-img" id="aboutImg" loading="lazy" />
+          <div class="about-badge-float">
+            <span class="badge-num">5.0</span>
+            <span class="badge-label">Google Rating</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-label">Tentang Kami</span>
+          <h2 class="section-title">Lebih dari Sekadar<br /><em>Secangkir Kopi</em></h2>
+          <p class="about-text">
+            Toko Kopi Meraya hadir sebagai <strong>specialty coffee shop</strong> yang tidak hanya menyajikan kopi
+            berkualitas tinggi, tetapi juga menjadi destinasi lengkap bagi para pecinta kopi di Surabaya.
+          </p>
+          <p class="about-text">
+            Kami menawarkan biji kopi pilihan dari berbagai daerah Nusantara, peralatan brewing profesional, serta
+            minuman yang diseduh langsung oleh barista berpengalaman. Seperti V60 Toraja Sapan yang menjadi andalan
+            kami.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">5.0</span>
+              <span class="stat-desc">Rating Bintang</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100+</span>
+              <span class="stat-desc">Ulasan Puas</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">15+</span>
+              <span class="stat-desc">Menu Pilihan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Menu Kami</span>
+        <h2 class="section-title">Pilihan untuk<br /><em>Setiap Selera</em></h2>
+        <p class="section-desc">Tersedia dalam pilihan <strong>Hot</strong> &amp; <strong>Cold</strong> — diseduh dengan
+          biji kopi berkualitas terbaik.</p>
+      </div>
+
+      <div class="menu-tabs" id="menuTabs">
+        <button class="tab-btn active" data-tab="espresso" id="tabEspresso">☕ Espresso Based</button>
+        <button class="tab-btn" data-tab="flavored" id="tabFlavored">🍮 Flavored</button>
+        <button class="tab-btn" data-tab="noncoffee" id="tabNonCoffee">🍵 Non-Coffee</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- ── ESPRESSO BASED ── -->
+        <div class="menu-panel active" data-panel="espresso">
+          <div class="menu-cards">
+            <div class="menu-card" id="menuAmericano">
+              <img src="Img/Americano.webp" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Americano</h3>
+              <p class="menu-card-desc">Nothing added, nothing hidden. Just coffee, pure and clear.</p>
+              <span class="menu-card-price">Rp 25.000</span>
+            </div>
+            <div class="menu-card" id="menuLatte">
+              <img src="Img/Latte.webp" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Latte</h3>
+              <p class="menu-card-desc">Soft milk meets bold espresso. Quiet balance in a cup.</p>
+              <span class="menu-card-price">Rp 30.000</span>
+            </div>
+            <div class="menu-card" id="menuCappuccino">
+              <img src="Img/Capucino.webp" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Cappuccino</h3>
+              <p class="menu-card-desc">A touch of foam. A heart of strength. Calm energy within.</p>
+              <span class="menu-card-price">Rp 30.000</span>
+            </div>
+            <div class="menu-card featured" id="menuDolce">
+              <div class="menu-card-badge">⭐ Signature</div>
+              <img src="Img/Dolce Asia.webp" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Dolce Asia</h3>
+              <p class="menu-card-desc">Sweet cream meets bold espresso. Familiar warmth, refined simplicity.</p>
+              <span class="menu-card-price">Rp 30.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── FLAVORED COFFEE ── -->
+        <div class="menu-panel" data-panel="flavored">
+          <div class="menu-cards">
+            <div class="menu-card featured" id="menuCaramel">
+              <div class="menu-card-badge">🏆 Popular</div>
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Caramel Macchiato</h3>
+              <p class="menu-card-desc">Espresso softened by caramel. Warm, golden, familiar.</p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+            <div class="menu-card" id="menuButterscotch">
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Butterscotch Cold</h3>
+              <p class="menu-card-desc">Golden smoothness. Sweet, light, and fleeting.</p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+            <div class="menu-card" id="menuMocha">
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Café Mocha</h3>
+              <p class="menu-card-desc">Chocolate whispers through espresso. A quiet sweetness.</p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+            <div class="menu-card" id="menuHazelnut">
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Hazelnut Latte</h3>
+              <p class="menu-card-desc">Nutty warmth. Creamy, toasty, and comforting.</p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── NON-COFFEE ── -->
+        <div class="menu-panel" data-panel="noncoffee">
+          <div class="menu-cards">
+            <div class="menu-card" id="menuChoco">
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Chocolate</h3>
+              <p class="menu-card-desc">Rich dark chocolate meets creamy milk. Comforting and indulgent in every sip.
+              </p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+            <div class="menu-card featured" id="menuMatcha">
+              <div class="menu-card-badge">🌿 Favorit</div>
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Matcha Latte</h3>
+              <p class="menu-card-desc">Slow pour, steady hands. Clarity unfolds with every sip.</p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+            <div class="menu-card" id="menuThaiTea">
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Thai Tea</h3>
+              <p class="menu-card-desc">Full-bodied calm. Rich, slow, deliberate. Teh Thailand autentik yang legendaris.
+              </p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+            <div class="menu-card" id="menuVanilla">
+              <img src="" alt="Menu Image" class="menu-card-img" loading="lazy" />
+              <div class="menu-card-tags"><span class="tag hot">Hot</span><span class="tag cold">Cold</span></div>
+              <h3 class="menu-card-name">Vanilla Milk</h3>
+              <p class="menu-card-desc">Full-bodied calm. Rich, slow, deliberate. Kehangatan vanilla yang menenangkan.
+              </p>
+              <span class="menu-card-price">Rp 35.000</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="menu-note">
+        <span>ℹ️</span>
+        <p>Semua minuman tersedia dalam pilihan <strong>Hot</strong> dan <strong>Cold</strong> kecuali yang ditandai
+          sebaliknya.</p>
+      </div>
+
+      <div class="menu-cta">
+        <p>Lihat menu lengkap dan pesan langsung via platform favorit kamu!</p>
+        <a href="https://gofood.co.id/surabaya/restaurant/toko-kopi-meraya-jalan-genteng-besar-77a-surabaya-9cc989aa-690f-4e49-b8e5-025eb9e24eb6"
+          target="_blank" class="btn btn-primary" id="menuOrderBtn">🛵 Lihat Menu Lengkap di GoFood</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEANS & EQUIPMENT SECTION ===== -->
+  <section class="beans" id="beans">
+    <div class="container">
+      <div class="beans-grid">
+        <div class="beans-content">
+          <span class="section-label light">Toko Kopi Kami</span>
+          <h2 class="section-title light">Biji Kopi & Peralatan<br /><em>Brewing Profesional</em></h2>
+          <p class="beans-text">
+            Meraya bukan sekadar café — kami adalah toko kopi lengkap. Temukan koleksi biji kopi single origin dari
+            berbagai penjuru Nusantara dan alat brewing berkualitas tinggi untuk pengalaman menyeduh kopi di rumah.
+          </p>
+          <div class="beans-features">
+            <div class="beans-feature">
+              <span class="feature-icon">🌱</span>
+              <div>
+                <strong>Single Origin Beans</strong>
+                <p>Biji pilihan dari Toraja, Aceh, Flores, dan berbagai daerah terbaik Indonesia</p>
+              </div>
+            </div>
+            <div class="beans-feature">
+              <span class="feature-icon">⚗️</span>
+              <div>
+                <strong>Brewing Equipment</strong>
+                <p>V60, French Press, Chemex, Moka Pot, dan aksesori brewing lengkap</p>
+              </div>
+            </div>
+            <div class="beans-feature">
+              <span class="feature-icon">👨‍🍳</span>
+              <div>
+                <strong>Konsultasi Barista</strong>
+                <p>Tim kami siap membantu kamu menemukan kopi dan metode seduhan yang tepat</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-outline-light" id="beansContactBtn">Hubungi Kami</a>
+        </div>
+        <div class="beans-img-wrap">
+          <!-- FOTO PRODUK: Masukkan path foto biji kopi/alat Anda di sini -->
+          <img src="Img/Produk.webp" alt="Peralatan Brewing Kopi" class="beans-img" id="beansImg" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS SECTION ===== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ulasan Pelanggan</span>
+        <h2 class="section-title">Apa Kata Mereka<br /><em>Tentang Kami</em></h2>
+        <div class="overall-rating">
+          <span class="rating-big">5.0</span>
+          <div class="rating-stars">★★★★★</div>
+          <span class="rating-count">100+ ulasan di Google</span>
+        </div>
+      </div>
+
+      <div class="reviews-carousel" id="reviewsCarousel">
+        <div class="review-card active" id="review1">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"V60 Toraja Sapan-nya luar biasa! Baru pertama kali ke sini langsung jatuh cinta.
+            Kopinya kompleks, ada fruity notes yang unik. Barista-nya juga ramah dan informatif banget."</p>
+          <div class="review-author">
+            <div class="review-avatar">A</div>
+            <div>
+              <strong>Adi S.</strong>
+              <span>Pelanggan Google Maps</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card" id="review2">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Tempatnya cozy banget, green tile-nya bikin aesthetic. Selain minuman enak, pilihan
+            biji kopi dan alatnya lengkap. Satu-satunya toko kopi di Surabaya yang bisa semua kebutuhan kopi saya
+            terpenuhi!"</p>
+          <div class="review-author">
+            <div class="review-avatar">R</div>
+            <div>
+              <strong>Rini M.</strong>
+              <span>Pelanggan Google Maps</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card" id="review3">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Hazelnut Latte-nya bikin nagih! Harganya juga sangat terjangkau untuk kualitas
+            specialty coffee seperti ini. Sudah jadi tempat nongkrong favorit. Higway recommended!"</p>
+          <div class="review-author">
+            <div class="review-avatar">D</div>
+            <div>
+              <strong>Dian P.</strong>
+              <span>Pelanggan Google Maps</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card" id="review4">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Beli beans Toraja di sini, di-grind sesuai metode saya, konsultasi dulu sama
+            baristanya yang super helpful. Ini beda banget dari toko kopi biasa. Worth it banget!"</p>
+          <div class="review-author">
+            <div class="review-avatar">B</div>
+            <div>
+              <strong>Budi H.</strong>
+              <span>Pelanggan Google Maps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-dots" id="carouselDots">
+        <button class="dot active" data-index="0" id="dot0"></button>
+        <button class="dot" data-index="1" id="dot1"></button>
+        <button class="dot" data-index="2" id="dot2"></button>
+        <button class="dot" data-index="3" id="dot3"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / VISIT SECTION ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-label">Kunjungi Kami</span>
+          <h2 class="section-title">Kami Ada untuk<br /><em>Melayani Kamu</em></h2>
+          <div class="contact-items">
+            <div class="contact-item" id="contactAddress">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Alamat</strong>
+                <p>Jl. Genteng Besar No.77A, Genteng,<br />Kec. Genteng, Surabaya, Jawa Timur 60275</p>
+              </div>
+            </div>
+            <div class="contact-item" id="contactHours">
+              <div class="contact-icon">🕐</div>
+              <div>
+                <strong>Jam Operasional</strong>
+                <p>Setiap Hari · 09:00 – 20:00 WIB</p>
+              </div>
+            </div>
+            <div class="contact-item" id="contactPhone">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Telepon / WhatsApp</strong>
+                <p><a href="tel:0811300576">0811-300-576</a></p>
+              </div>
+            </div>
+            <div class="contact-item" id="contactDelivery">
+              <div class="contact-icon">🛵</div>
+              <div>
+                <strong>Delivery & Takeaway</strong>
+                <p>Tersedia via GoFood & GrabFood</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a href="https://maps.app.goo.gl/q4GuER3iPyGJoTHm8" target="_blank" class="btn btn-primary"
+              id="contactMapBtn">📍 Lihat di Google Maps</a>
+            <a href="https://gofood.link/a/SnPYZ4j" target="_blank" class="btn btn-outline" id="contactGoFoodBtn">🛵
+              Order GoFood</a>
+          </div>
+        </div>
+        <div class="map-embed" id="mapEmbed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.6088!2d112.7384!3d-7.2614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb9c5bdac167%3A0x1e5d9d2b3e5e9b7d!2sToko+Kopi+Meraya!5e0!3m2!1sid!2sid!4v1711607234000"
+            width="100%" height="450" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Lokasi Toko Kopi Meraya di Google Maps"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span>☕</span>
+            <span>Toko Kopi Meraya</span>
+          </div>
+          <p class="footer-tagline">Your specialty coffee destination in the heart of Surabaya.</p>
+          <div class="footer-social">
+            <a href="https://gofood.link/a/SnPYZ4j" target="_blank" class="social-link" id="footerGofood"
+              aria-label="GoFood">🛵</a>
+            <a href="https://maps.app.goo.gl/q4GuER3iPyGJoTHm8" target="_blank" class="social-link" id="footerMaps"
+              aria-label="Google Maps">📍</a>
+            <a href="tel:0811300576" class="social-link" id="footerPhone" aria-label="Telepon">📞</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang Kami</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#beans">Biji Kopi & Alat</a></li>
+            <li><a href="#reviews">Ulasan</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Menu Populer</h4>
+          <ul>
+            <li>Caramel Macchiato Ice</li>
+            <li>Hazelnut Latte</li>
+            <li>Dolce Asia</li>
+            <li>Matcha Latte</li>
+            <li>Butterscotch Cold</li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Info Kontak</h4>
+          <p>📍 Jl. Genteng Besar No.77A<br />Surabaya, Jawa Timur 60275</p>
+          <p>📞 <a href="tel:0811300576">0811-300-576</a></p>
+          <p>🕐 09:00 – 20:00 (Setiap Hari)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Toko Kopi Meraya. Dibuat dengan ☕ & ❤️ di Surabaya.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
